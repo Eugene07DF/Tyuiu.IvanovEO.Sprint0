@@ -1,11 +1,15 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36414.22 d17.14
+VisualStudioVersion = 17.14.36414.22
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Task0", "Task0", "{36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.IvanovEO.Sprint0.Task0.V0", "Tyuiu.IvanovEO.Sprint0.Task0.V0\Tyuiu.IvanovEO.Sprint0.Task0.V0.csproj", "{2104FA9A-BA1D-4767-8092-FEA0366E795A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Task1", "Task1", "{70A01D83-C087-4BA4-8B4F-F2B56428888C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.IvanovEO.Sprint0.Task1.V0", "Tyuiu.IvanovEO.Sprint0.Task1.V0\Tyuiu.IvanovEO.Sprint0.Task1.V0.csproj", "{62BAA3F3-C8A8-4F73-AED5-9B890315CBD6}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -17,12 +21,17 @@ Global
 		{2104FA9A-BA1D-4767-8092-FEA0366E795A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{2104FA9A-BA1D-4767-8092-FEA0366E795A}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{2104FA9A-BA1D-4767-8092-FEA0366E795A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{62BAA3F3-C8A8-4F73-AED5-9B890315CBD6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62BAA3F3-C8A8-4F73-AED5-9B890315CBD6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62BAA3F3-C8A8-4F73-AED5-9B890315CBD6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62BAA3F3-C8A8-4F73-AED5-9B890315CBD6}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{2104FA9A-BA1D-4767-8092-FEA0366E795A} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
+		{62BAA3F3-C8A8-4F73-AED5-9B890315CBD6} = {70A01D83-C087-4BA4-8B4F-F2B56428888C}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {5B37E183-87EF-4372-B4C9-37C3B0475DE1}
